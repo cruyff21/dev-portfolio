@@ -1,81 +1,136 @@
+import { motion } from 'framer-motion';
+import { ArrowDown, ArrowUpRight, Whatsapp } from 'iconoir-react';
+import { buildWhatsAppUrl } from '../utils/whatsapp';
+import { HeroRobot } from './HeroRobot';
 
-import { Button } from '@/components/ui/button';
+const HERO_WHATSAPP_MSG =
+  'Olá Victor! Vi seu portfólio e quero conversar sobre um sistema, site ou automação para minha empresa.';
 
-const Hero = () => {
+const EASE_OUT = [0.22, 1, 0.36, 1] as const;
+
+export function Hero() {
   return (
-    <section id="hero" className="min-h-screen flex items-center justify-center pt-16">
-      <div className="container px-4 md:px-6">
-        <div className="grid gap-6 lg:grid-cols-[1fr_400px] lg:gap-12 xl:grid-cols-[1fr_500px]">
-          <div className="flex flex-col justify-center space-y-4">
-            <div className="space-y-2">
-              <h1 className="text-3xl font-bold tracking-tighter sm:text-4xl md:text-5xl lg:text-6xl/none">
-                Desenvolvedor Backend <br />
-                <span className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl text-primary">Soluções Robustas</span>
-              </h1>
-              <p className="mx-auto max-w-[700px] text-muted-foreground md:text-xl">
-                Dedicado no desenvolvimento de sistemas e APIs, com foco em entregar soluções funcionais e que gerem valor real.
-              </p>
-            </div>
-            <div className="flex flex-col sm:flex-row gap-3 min-[400px]:flex-row">
-              <Button 
-                asChild
-                size="lg" 
-                className="bg-primary hover:bg-primary/80 transition-colors"
-              >
-                <a href="#contato">Entre em contato</a>
-              </Button>
-              <Button 
-                variant="outline" 
-                size="lg" 
-                className="border-primary text-primary hover:bg-primary/10"
-                asChild
-              >
-                <a href="#projetos">Ver projetos</a>
-              </Button>
-            </div>
-            <div className="mt-6">
-              <div className="inline-block py-1 px-3 rounded-full border border-muted text-xs md:text-sm">
-                Tecnologias:{" "}
-                <span className="font-mono text-primary">
-                  Node.js, Python, SQL, NoSQL, AWS
-                </span>
-              </div>
-            </div>
-          </div>
-          <div className="flex items-center justify-center">
-            <div className="relative w-full max-w-sm aspect-square">
-              <div className="absolute inset-0 bg-gradient-to-tr from-primary/30 to-accent/30 rounded-full blur-3xl opacity-70"></div>
-              <div className="relative flex items-center justify-center w-full h-full">
-                <div className="rounded-xl bg-muted/20 backdrop-blur-sm border border-muted p-6 shadow-lg">
-                  <div className="space-y-2">
-                    <div className="flex items-center space-x-2">
-                      <div className="h-3 w-3 rounded-full bg-red-500"></div>
-                      <div className="h-3 w-3 rounded-full bg-yellow-500"></div>
-                      <div className="h-3 w-3 rounded-full bg-green-500"></div>
-                    </div>
-                    <div className="font-mono text-sm text-muted-foreground">
-                      <pre><code>{`// Meu código, minhas regras
-function iniciarBuildEspecial() {
-  const café = true;
-  const código = 'limpo';
-  const solução = 'escalável';
-  
-  return { 
-    café, 
-    código, 
-    solução 
-  };
-}`}</code></pre>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
+    <section
+      id="inicio"
+      className="dc-hero-notch relative flex min-h-[610px] flex-col justify-between overflow-hidden bg-[var(--dc-dark)] text-white md:min-h-[670px]"
+    >
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,_rgba(255,73,124,0.08)_0%,_rgba(31,39,50,0)_58%)]"
+      />
+
+      <motion.div
+        aria-hidden="true"
+        initial={{ opacity: 0, scale: 0.84 }}
+        animate={{ opacity: 1, scale: 1, rotate: 360 }}
+        transition={{
+          opacity: { duration: 0.8 },
+          scale: { duration: 0.9, ease: EASE_OUT },
+          rotate: { duration: 60, repeat: Infinity, ease: 'linear' },
+        }}
+        className="pointer-events-none absolute top-1/2 left-1/2 h-[360px] w-[360px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-white/10 sm:h-[460px] sm:w-[460px]"
+      />
+
+      <motion.div
+        aria-hidden="true"
+        initial={{ opacity: 0, scale: 0.88 }}
+        animate={{ opacity: 1, scale: 1, rotate: -360 }}
+        transition={{
+          opacity: { duration: 0.9, delay: 0.08 },
+          scale: { duration: 1, ease: EASE_OUT },
+          rotate: { duration: 80, repeat: Infinity, ease: 'linear' },
+        }}
+        className="pointer-events-none absolute top-1/2 left-1/2 h-[320px] w-[420px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[var(--dc-pink)]/20 sm:h-[400px] sm:w-[530px]"
+      />
+
+      <motion.div
+        aria-hidden="true"
+        initial={{ opacity: 0, scale: 0.88 }}
+        animate={{ opacity: 1, scale: 1, rotate: 360 }}
+        transition={{
+          opacity: { duration: 0.9, delay: 0.14 },
+          scale: { duration: 1.05, ease: EASE_OUT },
+          rotate: { duration: 72, repeat: Infinity, ease: 'linear' },
+        }}
+        className="pointer-events-none absolute top-1/2 left-1/2 h-[420px] w-[320px] -translate-x-1/2 -translate-y-1/2 rounded-full border border-[var(--dc-teal)]/15 sm:h-[510px] sm:w-[400px]"
+      />
+
+      <div className="relative z-10 mx-auto flex max-w-3xl flex-1 flex-col items-center justify-center px-6 pt-12 pb-8 text-center">
+        <HeroRobot />
+
+        <motion.p
+          initial={{ opacity: 0, y: 12 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.4, delay: 0.08, ease: EASE_OUT }}
+          className="mt-5 text-[11px] font-bold uppercase tracking-[0.26em] text-[var(--dc-pink)]"
+        >
+          Sistemas · Sites · Automações
+        </motion.p>
+
+        <motion.h1
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.15, ease: EASE_OUT }}
+          className="mt-4 text-[clamp(2.35rem,5.4vw,4.35rem)] leading-[1.08] tracking-[-0.02em] text-white"
+        >
+          <span className="font-light">Sua empresa no </span>
+          <strong className="font-bold">piloto automático.</strong>
+        </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 14 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.45, delay: 0.24, ease: EASE_OUT }}
+          className="mt-4 max-w-md text-sm font-light text-white/75 sm:text-base"
+        >
+          Menos trabalho manual. Mais tempo para vender.
+        </motion.p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 14, scale: 0.96 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          transition={{ duration: 0.45, delay: 0.32, ease: EASE_OUT }}
+          className="mt-8 flex flex-wrap items-center justify-center gap-3.5"
+        >
+          <a
+            href={buildWhatsAppUrl(HERO_WHATSAPP_MSG)}
+            target="_blank"
+            rel="noreferrer"
+            className="dc-pill-primary h-12 px-9"
+          >
+            <Whatsapp width={16} height={16} />
+            <span>Começar um projeto</span>
+            <ArrowUpRight width={15} height={15} />
+          </a>
+
+          <a
+            href="#projetos"
+            className="inline-flex h-12 items-center gap-2 rounded-full border border-white/25 px-7 text-[11px] font-bold uppercase tracking-[0.16em] text-white transition-colors hover:border-white hover:bg-white/10"
+          >
+            <span>Ver projetos</span>
+          </a>
+        </motion.div>
       </div>
+
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.5, delay: 0.55 }}
+        className="relative z-10 flex flex-col items-center pb-14"
+      >
+        <a
+          href="#intro"
+          aria-label="Rolar para baixo"
+          className="flex h-10 w-6 items-start justify-center rounded-full border-2 border-white/80 p-1 text-white transition-colors hover:border-[var(--dc-pink)]"
+        >
+          <motion.span
+            animate={{ y: [0, 8, 0] }}
+            transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
+            className="h-2 w-1 rounded-full bg-white"
+          />
+        </a>
+        <ArrowDown width={12} height={12} className="mt-1.5 text-white/45" />
+      </motion.div>
     </section>
   );
-};
-
-export default Hero;
+}

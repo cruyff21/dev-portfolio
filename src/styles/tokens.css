@@ -1,0 +1,20 @@
+:root {
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --dc-dark: #1f2732;
+  --dc-dark-deep: #171d26;
+  --dc-dark-card: #27313f;
+  --dc-white: #ffffff;
+  --dc-light: #f4f4f5;
+
+  --dc-pink: #ff497c;
+  --dc-pink-hover: #e9386b;
+  --dc-lime: #a0ce4e;
+  --dc-teal: #00bea3;
+  --dc-orange: #f1894c;
+
+  --dc-heading: #323232;
+  --dc-body: #7f7f7f;
+  --dc-muted: #9a9a9a;
+  --dc-border: #e1e1e1;
+}

@@ -1,73 +1,27 @@
-# Welcome to your Lovable project
+# Site Comercial & Portfólio — Victor Estevam
 
-## Project info
+Página orientada a conversão de clientes (empresários, escritórios contábeis, postos de combustível e negócios locais), sem jargão técnico, com demonstrações interativas de sistemas reais e contato direto via **WhatsApp** e **LinkedIn**.
 
-**URL**: https://lovable.dev/projects/b516e5ca-b3fb-42d1-98b2-766f73f9fff0
+## Direção de arte & componentes utilizados
 
-## How can I edit this code?
+- **Editorial Paper, Ink & Operation Green** (`styles.refero.design`): papel `#F6F2EB`, pedra `#EDE7DC`, tinta `#141413`, grafite de contraste `#121210` e acento `#0F6A4A` + `#B85C1E`, com tipografia `Instrument Serif` + `Plus Jakarta Sans` + `JetBrains Mono`.
+- **Magic UI:** `AnimatedBeam` (fluxo de integração na faixa escura), `AnimatedList` (operação ao vivo na Hero) e mockups interativos de celular/painel.
+- **React Bits:** `SplitText` (abertura tipográfica), `FlowingMenu` (índice editorial de soluções), `CardSwap` (pilha arrastável de casos reais) e `Magnet` sutil no botão de WhatsApp.
+- **Animate UI:** tabs deslizantes com `layoutId`, `SlidingNumber` no diagnóstico Antes × Depois e Accordion editorial.
+- **Design Spells:** recibo de projeto "impresso" (*Run Receipt*) ao folhear casos reais e prévia da mensagem de WhatsApp no hover (*Dub.co*).
+- **Originkit:** `TextMorph` na palavra-chave itálica da manchete.
+- **Iconoir:** família única de ícones com `strokeWidth={1.4}`.
 
-There are several ways of editing your application.
+## Como rodar
 
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/b516e5ca-b3fb-42d1-98b2-766f73f9fff0) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
+npm install
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+## Build
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/b516e5ca-b3fb-42d1-98b2-766f73f9fff0) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/tips-tricks/custom-domain#step-by-step-guide)
+```bash
+npm run build
+npm run preview
+```
