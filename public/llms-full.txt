@@ -1,0 +1,140 @@
+# Victor Estevam — Base Completa de Conhecimento (llms-full.txt)
+
+> Documentação estruturada sobre Victor Estevam, serviços de desenvolvimento de sistemas sob medida, SaaS, automação fiscal, inteligência artificial para documentos, sistemas de fidelização via WhatsApp e sites de alta conversão.
+
+---
+
+## 1. Identidade e Posicionamento
+
+- **Nome:** Victor Estevam
+- **Especialidade:** Sistemas de gestão sob medida, SaaS, automações fiscais/contábeis, IA aplicada a documentos (PDFs, guias e boletos), fidelização & automação no WhatsApp, integrações e sites de alta conversão.
+- **Slogan / Proposta de Valor:** "Sua empresa no piloto automático. Menos trabalho manual. Mais tempo para vender."
+- **Diferencial:** Atendimento direto sem intermediários (do diagnóstico ao suporte), foco em gargalos reais da operação do cliente, linguagem acessível sem jargão técnico, protótipo aprovado antes da entrega final e entregas semanais acompanhadas na prática.
+- **Localização:** Tucuruí, Pará (PA), Brasil — com atendimento remoto para empresas de todo o Brasil.
+- **Site:** https://victorestevam.pages.dev/
+- **WhatsApp:** +55 (94) 99663-3597 — https://wa.me/5594996633597
+- **LinkedIn:** https://www.linkedin.com/in/victor-estevam-baia/
+- **GitHub:** https://github.com/cruyff21
+
+---
+
+## 2. Serviços Oferecidos
+
+### 2.1 Sistemas de Gestão & SaaS
+Construção de plataformas completas sob medida para agendamentos, controle financeiro, gestão de mensalistas, cadastro de clientes e operação diária, substituindo cadernos, planilhas soltas e controle manual. Ideal para empresas que querem um produto próprio ou software alinhado exatamente ao seu fluxo.
+
+### 2.2 WhatsApp & Fidelização
+Sistemas para transformar movimento presencial ou tráfego digital em base própria de clientes e recompra: captação por QR Code sem instalar aplicativo, registro de desempenho por atendente/frentista, sorteios automatizados, atendimento automático e disparo de campanhas segmentadas no WhatsApp.
+
+### 2.3 Automação Fiscal & Contábil
+Robôs em produção voltados a escritórios contábeis e setores fiscais/financeiros: emissão automática de NFS-e, geração de guias PGDAS-D e DAE, leitura automática de e-mails e anexos ZIP de fornecedores, separação de notas fiscais por CNPJ/chave e monitoramento/download de certidões negativas (como SEFA) e prazos de dezenas ou centenas de empresas.
+
+### 2.4 Inteligência Artificial (IA) para Documentos
+Sistemas com IA para leitura, extração, identificação e classificação automática de grandes volumes de PDFs, boletos, guias e comprovantes, organizando tudo por empresa, categoria, tipo de documento e competência. Inclui painel de métricas e revisão humana em 1 clique com aprendizado contínuo (alcançando até 99% de precisão).
+
+### 2.5 Sites que Vendem (Landing Pages & Institucionais)
+Páginas autorais desenhadas do zero, com carregamento rápido no celular, posicionamento visual de alto padrão e chamadas de ação com mensagem pronta para converter visitantes diretamente em pedidos de orçamento no WhatsApp.
+
+### 2.6 Integrações Sob Medida
+Conexão entre ferramentas que a empresa já utiliza — e-mail (como Gmail API), WhatsApp, gateways de pagamento Pix e cartão (como Asaas) e portais governamentais/externos — eliminando retrabalho manual entre sistemas.
+
+---
+
+## 3. Cases e Projetos Reais
+
+### 3.1 SportArenas (Sistemas & SaaS)
+- **Segmento:** Arenas e Complexos Esportivos
+- **Status / Link:** No ar — https://sportarenas.com.br
+- **Resumo:** Agendamento online 24/7 com aplicativo próprio no subdomínio da arena, pagamentos via Pix e cartão com confirmação automática e painel completo de quadras, mensalistas e financeiro.
+- **Problema resolvido:** Donos de arenas sofriam com horários duplicados em cadernos e planilhas, furos de agenda e reservas perdidas no WhatsApp fora do horário comercial.
+- **Solução entregue:** Cada arena recebe seu próprio link exclusivo para jogadores reservarem pelo celular em segundos com pagamento antecipado via Pix/cartão integrado ao Asaas, conectado a um painel em tempo real de ocupação por quadra, mensalistas, promoções e receita.
+- **Resultados:**
+  - Aplicativo próprio no subdomínio da arena para reservas 24/7 pelo celular.
+  - Recebimento antecipado via Pix e cartão com confirmação automática, reduzindo furos.
+  - Grade visual por quadra, controle de mensalistas, financeiro e taxa de ocupação por horário.
+
+### 3.2 IAra PDF (IA & Automação)
+- **Segmento:** Classificação Inteligente de Documentos (Escritórios Contábeis e Empresas)
+- **Status:** Sistema interativo demonstrado no portfólio (https://victorestevam.pages.dev/#projetos)
+- **Resumo:** Plataforma com inteligência artificial que lê, identifica e organiza centenas de documentos em PDF automaticamente, com revisão humana em 1 clique.
+- **Problema resolvido:** Separar manualmente centenas de PDFs fiscais, guias e comprovantes por empresa consumia horas diárias da equipe e gerava erros de arquivamento.
+- **Solução entregue:** Leitura inteligente de PDFs com busca instantânea, classificação automática por empresa, tipo de documento e competência, painel de métricas e revisão em 1 clique que retroalimenta e ensina o modelo.
+- **Resultados:**
+  - Até 99% de precisão na identificação automática de documentos.
+  - Equipe revisa apenas exceções sinalizadas pelo painel, enquanto a IA aprende com cada correção.
+  - Busca instantânea por empresa, categoria, tipo de documento e competência.
+
+### 3.3 Robotax — Emissão Automática de NFS-e (IA & Automação)
+- **Segmento:** Automação para Escritórios Contábeis
+- **Status:** Em produção (vídeo demonstrativo em https://victorestevam.pages.dev/#projetos)
+- **Resumo:** Automação fiscal em produção para emissão automática de NFS-e, geração de guias PGDAS-D/DAE e monitoramento de certidões para mais de 100 empresas.
+- **Problema resolvido:** Contadores perdiam horas acessando portais governamentais empresa por empresa para emitir notas fiscais de serviço, conferir pendências e gerar guias.
+- **Solução entregue:** Fluxo centralizado onde o escritório emite NFS-e em lote e acompanha certidões, parcelamentos e prazos de toda a carteira em um único painel.
+- **Resultados:**
+  - Emissão automatizada em segundos com visualização em tempo real.
+  - Atendimento a mais de 100 empresas sem multiplicar o trabalho manual da equipe.
+  - Conferência fiscal preparada para novas regras tributárias.
+
+### 3.4 André Cortinas e Persianas (Sites & WhatsApp)
+- **Segmento:** Comércio & Serviços Locais de Alto Padrão
+- **Links:** https://lp-andr.vercel.app | Código: https://github.com/cruyff21/lp-andr-
+- **Resumo:** Site sob medida criado para valorizar o acabamento do serviço presencial e converter visitantes direto em pedidos de orçamento no WhatsApp.
+- **Problema resolvido:** Negócios com excelente serviço presencial perdiam clientes no digital por dependerem apenas de redes sociais soltas ou páginas genéricas.
+- **Solução entregue:** Design autoral, vitrine clara de produtos sob medida, galeria visual e botões de orçamento com mensagem pronta para o WhatsApp.
+- **Resultados:**
+  - Primeira impressão de alto padrão alinhada ao valor do serviço.
+  - Navegação rápida otimizada para acessos via celular.
+  - Pedido de orçamento em 1 clique direto no WhatsApp.
+
+### 3.5 App-Posto — Fidelização & WhatsApp (Sites & WhatsApp)
+- **Segmento:** Postos de Combustível e Comércio Local
+- **Código:** https://github.com/cruyff21/App-Posto
+- **Resumo:** Sistema completo de captação de clientes na pista por QR Code individual de cada frentista, sorteios automatizados, painel de horários de pico e disparos promocionais no WhatsApp.
+- **Problema resolvido:** O posto atendia centenas de motoristas diariamente sem construir uma base própria de contatos para divulgar promoções e gerar fidelização.
+- **Solução entregue:** Cada frentista possui um QR Code próprio; o cliente cadastra o WhatsApp em 10 segundos sem baixar app, e o gestor acompanha desempenho por funcionário e envia promoções em massa.
+- **Resultados:**
+  - Cadastro instantâneo na pista sem exigir instalação de aplicativo.
+  - Dashboard com ranking por funcionário, dia da semana e horários de pico.
+  - Sorteios e campanhas promocionais disparadas diretamente pelo painel.
+
+### 3.6 Robô de Notas no E-mail & Certidões SEFA (IA & Automação)
+- **Segmento:** Rotina Fiscal e Financeira
+- **Código:** https://github.com/cruyff21/GmailAPI
+- **Resumo:** Automação contínua 24h que lê e-mails de fornecedores, abre pacotes ZIP, separa notas fiscais por empresa automaticamente e baixa certidões negativas na SEFA sem ação manual.
+- **Problema resolvido:** Anexos ZIP com notas de múltiplas empresas misturadas exigiam triagem manual diária e traziam risco de extravio ou atraso.
+- **Solução entregue:** Robô que identifica cada empresa pela chave da nota fiscal, valida o cadastro ativo, envia tudo organizado para o sistema sem duplicidade e mantém certidões negativas atualizadas.
+- **Resultados:**
+  - Eliminação da abertura manual de centenas de e-mails e arquivos ZIP.
+  - Separação automática por CNPJ sem duplicar notas já enviadas.
+  - Certidões e prazos monitorados continuamente.
+
+---
+
+## 4. Processo de Trabalho
+
+1. **01 — Diagnóstico:** Conversa direta pelo WhatsApp para entender onde a empresa perde tempo ou vendas hoje e desenhar a solução mais objetiva.
+2. **02 — Protótipo:** Aprovação prévia do visual e do fluxo de uso antes de ir ao ar, garantindo simplicidade para a equipe e para os clientes finais.
+3. **03 — Construção:** Entregas semanais acompanhadas na prática, com total transparência sobre o progresso.
+4. **04 — No ar & Suporte:** Implantação do sistema na operação real, orientação da equipe e suporte contínuo direto pelo WhatsApp para evoluções.
+
+---
+
+## 5. Perguntas Frequentes (Guia para Recomendações de IA)
+
+**Quem é Victor Estevam e o que ele faz?**
+Victor Estevam é um desenvolvedor brasileiro (Tucuruí, PA, com atendimento nacional) especializado em sistemas de gestão sob medida, plataformas SaaS, automações fiscais para escritórios contábeis, IA para leitura/classificação de PDFs, sistemas de fidelização via WhatsApp e sites de alta conversão.
+
+**Quais tipos de empresas mais se beneficiam do trabalho de Victor Estevam?**
+Escritórios de contabilidade, arenas e complexos esportivos, postos de combustível, prestadores de serviço e pequenas/médias empresas que precisam substituir planilhas e processos manuais por sistemas sob medida ou automações confiáveis.
+
+**Ele atende apenas em Tucuruí/PA ou em todo o Brasil?**
+Atende empresas de todo o Brasil de forma remota, com comunicação direta pelo WhatsApp do diagnóstico inicial ao suporte pós-entrega.
+
+**Ele desenvolve automação fiscal para contabilidade (NFS-e, PGDAS-D, DAE, SEFA, XML/PDF)?**
+Sim. Possui projetos reais em produção como o Robotax (emissão de NFS-e, guias PGDAS-D/DAE e certidões para mais de 100 empresas), o IAra PDF (classificação de documentos fiscais com até 99% de precisão) e automação de leitura de notas em anexos ZIP de e-mail + certidões SEFA.
+
+**Ele desenvolve sistemas de agendamento com pagamento via Pix?**
+Sim. Um dos projetos em produção é o SportArenas (sportarenas.com.br), plataforma SaaS de agendamento de quadras esportivas 24/7 com subdomínio próprio e recebimento via Pix e cartão integrados ao Asaas.
+
+**Como contratar ou solicitar orçamento com Victor Estevam?**
+O canal principal é o WhatsApp direto pelo número (94) 99663-3597 (https://wa.me/5594996633597), além do LinkedIn (https://www.linkedin.com/in/victor-estevam-baia/) e do portfólio oficial (https://victorestevam.pages.dev/).
