@@ -77,7 +77,7 @@ Conexão entre ferramentas que a empresa já utiliza — e-mail (como Gmail API)
 
 ### 3.4 André Cortinas e Persianas (Sites & WhatsApp)
 - **Segmento:** Comércio & Serviços Locais de Alto Padrão
-- **Links:** https://lp-andr.vercel.app | Código: https://github.com/cruyff21/lp-andr-
+- **Links:** https://andrecortinas.pages.dev | Código: https://github.com/cruyff21/lp-andr-
 - **Resumo:** Site sob medida criado para valorizar o acabamento do serviço presencial e converter visitantes direto em pedidos de orçamento no WhatsApp.
 - **Problema resolvido:** Negócios com excelente serviço presencial perdiam clientes no digital por dependerem apenas de redes sociais soltas ou páginas genéricas.
 - **Solução entregue:** Design autoral, vitrine clara de produtos sob medida, galeria visual e botões de orçamento com mensagem pronta para o WhatsApp.

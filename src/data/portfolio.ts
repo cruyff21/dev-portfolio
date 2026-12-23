@@ -228,9 +228,9 @@ export const PROJECTS: ProjectProof[] = [
     category: 'Sites & WhatsApp',
     mediaType: 'image',
     mediaSrc: '/prints/lp-andre.png',
-    liveUrl: 'https://lp-andr.vercel.app',
+    liveUrl: 'https://andrecortinas.pages.dev',
     githubUrl: 'https://github.com/cruyff21/lp-andr-',
-    badge: 'No ar · lp-andr.vercel.app',
+    badge: 'No ar · andrecortinas.pages.dev',
     summary:
       'Site sob medida criado para valorizar o acabamento do serviço presencial e converter visitantes direto em pedidos de orçamento no WhatsApp.',
     problem:
